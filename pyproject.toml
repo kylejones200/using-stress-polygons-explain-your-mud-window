@@ -1,0 +1,35 @@
+[project]
+name = "using-stress-polygons-explain-your-mud-window"
+version = "0.1.0"
+description = "Public companion for the Medium mud-window / stress-polygon tutorial"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+mud-window = "stress_mud_window.analyzer:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stress_mud_window"]
+
+[tool.hatch.build]
+include = [
+  "src/stress_mud_window/data_well_logs.csv",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
