@@ -4,7 +4,6 @@ Public companion for the Medium article:
 
 https://medium.com/@kyle-t-jones/using-stress-polygons-explain-your-mud-window-a-python-workflow-for-drilling-da7da7bf4987
 
-The article pointed readers at `github.com/kylejones200/geosuite`, which is a private/archived package source. This repo is the **public, runnable example** with a clearly labeled sample CSV.
 
 ## Sample CSV
 
